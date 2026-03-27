@@ -466,8 +466,7 @@ func TestAlertmanagerSharding(t *testing.T) {
 			defer s.Close()
 
 			flags := mergeFlags(AlertmanagerFlags(),
-				AlertmanagerS3Flags(),
-				AlertmanagerGrafanaCompatibilityFlags())
+				AlertmanagerS3Flags())
 
 			// Start dependencies.
 			consul := e2edb.NewConsul()
